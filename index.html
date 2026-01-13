@@ -1,0 +1,182 @@
+﻿<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>China Travel — สำรวจจีนในแบบคุณ</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <nav>
+    <div class="container nav-con">
+      <a class="logo" href="#home">
+        <span class="logo-icon">🌏</span>
+        <span>China<span class="text-primary">Travel</span></span>
+      </a>
+
+      <ul class="menu">
+        <li><a href="#home">หน้าหลัก</a></li>
+        <li><a href="#places">ที่เที่ยว</a></li>
+        <li><a href="#gallery">แกลเลอรี</a></li>
+        <li><a href="#planner">จัดทริป</a></li>
+        <li><a href="#footer" class="btn-nav">ติดต่อเรา</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="container hero-con">
+      <div class="hero-text" data-reveal>
+        <span class="badge-capsule">🏯 เที่ยวจีนสายวัฒนธรรม & ธรรมชาติ</span>
+        <h1>กำแพงเมืองจีน • หวงซาน • จิ่วจ้ายโกว<br><span class="text-gradient">ทริปสั้น ๆ ครบทุกไฮไลต์</span></h1>
+        <p>
+          เว็บตัวอย่าง (ไม่มี Backend) สำหรับค้นหา + ตัวกรอง + เพิ่มเข้าแพลน 1 วัน
+          เหมาะสำหรับทำพอร์ตหรือส่งงาน
+        </p>
+        <div class="hero-btns">
+          <a href="#places" class="btn-primary">ดูที่เที่ยวแนะนำ</a>
+          <a href="#planner" class="btn-outline">วางแผนเดินทาง</a>
+        </div>
+        
+        <div class="stats-row">
+          <div><b>10+</b><small>จุดเช็คอิน</small></div>
+          <div><b>100%</b><small>วัฒนธรรม & ธรรมชาติ</small></div>
+          <div><b>3 วัน 2 คืน</b><small>แพลนท่องเที่ยวง่าย</small></div>
+        </div>
+      </div>
+      
+      <div class="hero-img" data-reveal>
+        <div class="img-blobs">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDByO4rLKDCYpd21z6U77MGR1Wn1VxkoNndw&s" alt="วิวประเทศจีน">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section-gray" id="places">
+    <div class="container">
+      <div class="section-header center">
+        <h2>ที่เที่ยวแนะนำในจีน</h2>
+        <p>ค้นหา + ตัวกรอง + กด “เพิ่มเข้าแพลน” ได้ และคลิกการ์ดเพื่อดูรายละเอียด</p>
+      </div>
+
+      <div class="toolbar" data-reveal>
+        <div class="searchbox">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input id="searchInput" type="search" placeholder="ค้นหา เช่น กำแพงเมืองจีน, จิ่วจ้ายโกว, หวงซาน..." />
+        </div>
+        <div class="filterbar" id="filterBar"></div>
+      </div>
+
+      <div class="places-grid" id="placesGrid" data-reveal></div>
+    </div>
+  </section>
+
+  <section class="section-white" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <h2>บรรยากาศจีนที่คุณอาจะชื่นชอบ</h2>
+        <p>มุมถ่ายรูปสวย ๆ ทั้งวัฒนธรรมและธรรมชาติ</p>
+      </div>
+
+      <div class="slider-wrapper" data-reveal>
+        <div class="slider">
+          <input type="radio" name="gal" id="g1" checked>
+          <input type="radio" name="gal" id="g2">
+          <input type="radio" name="gal" id="g3">
+
+          <div class="slides">
+            <div class="slide">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpjvOEN-l08BMF0EMKZrbuwGkWFDHaFwKS_A&s" alt="กำแพงเมืองจีน">
+              <div class="caption">🏯 กำแพงเมืองจีน</div>
+            </div>
+            <div class="slide">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-h2G8asBRa3FH920RT-GpqYoiTdSLF5QnYQ&s" alt="หวงซาน">
+              <div class="caption">⛰ หวงซาน</div>
+            </div>
+            <div class="slide">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1HDHjzK-habOd7ACpZVPBMTIfIzLOhrA3-g&s" alt="จิ่วจ้ายโกว">
+              <div class="caption">🌅 จิ่วจ้ายโกว</div>
+            </div>
+          </div>
+
+          <div class="slider-nav">
+            <label for="g1" aria-label="ไปสไลด์ 1"></label>
+            <label for="g2" aria-label="ไปสไลด์ 2"></label>
+            <label for="g3" aria-label="ไปสไลด์ 3"></label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-green" id="planner">
+    <div class="container">
+      <div class="planner-layout">
+        <div class="planner-info" data-reveal>
+          <h2>วางแผนไปทริปที่ต่างๆ</h2>
+          <p>เลือกสถานที่จากด้านบน แล้วรายการจะมาปรากฏที่นี่ คุณสามารถคัดลอกแพลนส่งให้เพื่อนได้ทันที</p>
+
+          <div class="feature-list">
+            <div class="f-item">✅ ไม่ต้องสมัครสมาชิก</div>
+            <div class="f-item">✅ บันทึกอัตโนมัติ</div>
+            <div class="f-item">✅ จัดลำดับง่าย</div>
+          </div>
+        </div>
+
+        <div class="planner-card" data-reveal>
+          <div class="card-head">
+            <h3>📍 รายการเดินทาง</h3>
+            <div class="actions">
+              <button class="btn-sm" id="copyPlanBtn">คัดลอก</button>
+              <button class="btn-sm danger" id="clearPlanBtn">ล้าง</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <ul id="planList" class="plan-list"></ul>
+          </div>
+          <div class="card-foot">
+            <small>💡 แก้รูป/ข้อความใน <code>places.js</code> ได้เลย เว็บจะอัปเดตอัตโนมัติ</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-con">
+        <div class="brand">
+          <h3>China<span class="text-primary">Travel</span></h3>
+          <p>เว็บไซต์ท่องเที่ยวประเทศจีน (Static) — HTML/CSS/JS ไม่มี Backend</p>
+        </div>
+        <div class="links">
+          <h4>เมนูลัด</h4>
+          <a href="#places">ที่เที่ยว</a>
+          <a href="#planner">จัดทริป</a>
+          <a href="#gallery">รูปภาพ</a>
+        </div>
+        <div class="contact">
+          <h4>ติดต่อ</h4>
+          <p>Line: @china.travel</p>
+          <p>IG: china.travel</p>
+          <p>โทร: 0X-XXX-XXXX</p>
+        </div>
+      </div>
+      <div class="copyright">
+        © 2025 China Travel. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="places.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+﻿<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>รายละเอียดสถานที่ | ChineseTravel</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <nav>
+    <div class="container nav-con">
+      <a class="logo" href="index.html#home">
+        <span class="logo-icon">🌿</span>
+        <span>Chinese<span class="text-primary">Travel</span></span>
+      </a>
+
+      <ul class="menu">
+        <li><a href="index.html#home">หน้าแรก</a></li>
+        <li><a href="index.html#places">สถานที่ท่องเที่ยว</a></li>
+        <li><a href="index.html#gallery">แกลเลอรี</a></li>
+        <li><a href="index.html#planner">แผนการเดินทาง</a></li>
+        <li><a href="index.html#footer" class="btn-nav">ติดต่อเรา</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="section-gray detail-page">
+    <div class="container">
+      <div class="detail-grid" id="detailContent" data-reveal>
+        <div class="detail-media">
+          <div class="detail-slider">
+            <input type="radio" name="detailGallery" id="dg1" checked>
+            <input type="radio" name="detailGallery" id="dg2">
+            <input type="radio" name="detailGallery" id="dg3">
+            <input type="radio" name="detailGallery" id="dg4">
+
+            <div class="detail-slides">
+              <div class="detail-slide"><img id="detailImage1" src="" alt=""></div>
+              <div class="detail-slide"><img id="detailImage2" src="" alt=""></div>
+              <div class="detail-slide"><img id="detailImage3" src="" alt=""></div>
+              <div class="detail-slide"><img id="detailImage4" src="" alt=""></div>
+            </div>
+
+            <div class="detail-arrows a1">
+              <label class="prev" for="dg4" aria-label="รูปก่อนหน้า">‹</label>
+              <label class="next" for="dg2" aria-label="รูปถัดไป">›</label>
+            </div>
+            <div class="detail-arrows a2">
+              <label class="prev" for="dg1" aria-label="รูปก่อนหน้า">‹</label>
+              <label class="next" for="dg3" aria-label="รูปถัดไป">›</label>
+            </div>
+            <div class="detail-arrows a3">
+              <label class="prev" for="dg2" aria-label="รูปก่อนหน้า">‹</label>
+              <label class="next" for="dg4" aria-label="รูปถัดไป">›</label>
+            </div>
+            <div class="detail-arrows a4">
+              <label class="prev" for="dg3" aria-label="รูปก่อนหน้า">‹</label>
+              <label class="next" for="dg1" aria-label="รูปถัดไป">›</label>
+            </div>
+
+            <div class="detail-nav">
+              <label for="dg1" aria-label="รูป 1"></label>
+              <label for="dg2" aria-label="รูป 2"></label>
+              <label for="dg3" aria-label="รูป 3"></label>
+              <label for="dg4" aria-label="รูป 4"></label>
+            </div>
+          </div>
+        </div>
+
+        <div class="detail-info">
+          <span class="badge-capsule">สถานที่แนะนำ</span>
+          <h1 id="detailTitle">รายละเอียดสถานที่</h1>
+          <div class="detail-meta" id="detailMeta"></div>
+          <p class="detail-desc" id="detailDesc"></p>
+          <div class="detail-tags" id="detailTags"></div>
+
+          <div class="detail-actions">
+            <a class="btn-outline" href="index.html#places">กลับไป</a>
+            <a class="btn-primary" id="detailMap" target="_blank" rel="noreferrer">เปิดใน Google Maps</a>
+            <button class="btn-outline" id="detailAddBtn">เพิ่มเข้าแผนการเดินทาง</button>
+          </div>
+
+          <div class="detail-note">
+            *แนะนำให้ตรวจสอบเวลาเปิดทำการล่าสุดและประกาศก่อนเดินทาง
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-empty" id="detailNotFound" hidden>
+        <h3>ไม่พบสถานที่</h3>
+        <p class="subtitle">ลิงก์อาจไม่ถูกต้อง หรือสถานที่ถูกลบออกจากรายการแล้ว</p>
+        <a class="btn-primary" href="index.html#places">กลับไปยังสถานที่แนะนำ</a>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-con">
+        <div class="brand">
+          <h3>Thailand<span class="text-primary">Travel</span></h3>
+          <p>เว็บไซต์ท่องเที่ยวสถานที่สำคัญในประเทศไทย — HTML/CSS/JS แบบ Static</p>
+        </div>
+        <div class="links">
+          <h4>เมนูด่วน</h4>
+          <a href="index.html#places">สถานที่ท่องเที่ยว</a>
+          <a href="index.html#planner">แผนการเดินทาง</a>
+          <a href="index.html#gallery">แกลเลอรี</a>
+        </div>
+        <div class="contact">
+          <h4>ติดต่อเรา</h4>
+          <p>Line: @thai.travel</p>
+          <p>Facebook: thai.travel</p>
+          <p>โทร: 0X-XXX-XXXX</p>
+        </div>
+      </div>
+      <div class="copyright">
+        © 2026 Thai Travel. สงวนลิขสิทธิ์ทั้งหมด
+      </div>
+    </div>
+  </footer>
+
+  <script src="places.js"></script>
+  <script src="detail.js"></script>
+</body>
+</html>
